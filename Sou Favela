@@ -1,0 +1,20 @@
+import time
+
+soufavela = [
+    ("Eu rodo becos e vielas", 0.10),
+    ("E não encontrei ninguém que tenha a beleza dela", 2.1),
+    ("Sou do morro, sou favela", 1),
+    ("Mas meu coração se apaixonou por essa Cinderela", 1.6),
+    ("Ela é da Zona Sul, loirinha de olho azul", 1.3),
+    ("E o impasse é o pai dela", 1.3),
+    ("Só porque eu sou neguin', moro num barraquin'", 1.3),
+    ("DM ME FOR THIS!", 5),
+]
+
+for line, delay in soufavela:
+    for char in line:
+        print(char, end="", flush=True)
+        time.sleep(0.05)
+
+    print()
+    time.sleep(delay)
